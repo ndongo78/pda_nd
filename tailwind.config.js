@@ -4,7 +4,15 @@ module.exports = {
 
   presets: [require('nativewind/preset')],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        primary: '#3490dc',
+        secondary: '#ffed4a',
+        accent: '#e3342f',
+        bgColor: '#ffffff',
+        borderColor: '#e5e7eb',
+      },
+    },
   },
   plugins: [],
 };
