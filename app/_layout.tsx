@@ -6,7 +6,7 @@ export default function RootLayout(){
 
     return (
         <Stack>
-         <Stack.screen name="index" options={{headerTitle: 'Home'}} />
+         <Stack.Screen name="index" options={{headerTitle: 'Home'}} />
         </Stack>
         )
     }
